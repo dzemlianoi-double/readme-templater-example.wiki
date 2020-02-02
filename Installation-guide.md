@@ -31,4 +31,5 @@ Installation is available via `Docker file` and `Local software`
 * Create the database - `rails db:create`
 * Migrate the database - `rails db:migrate`
 * Create initial data - `rails db:seed`
+* Start server - `rails s`
 
