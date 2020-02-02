@@ -29,6 +29,7 @@ Installation is available via `Docker file` and `Local software`
 * Ask `test.key` file and put it to `config/credentials`
 * Install all the libraries - `bundle install`
 * Create the database - `rails db:create`
+* Ask the developers to provide
 * Migrate the database - `rails db:migrate`
 * Create initial data - `rails db:seed`
 * Start server - `rails s`
