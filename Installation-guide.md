@@ -14,7 +14,7 @@ Installation is available via `Docker file` and `Local software`
 * Ask `development.key` file and put it to `config/credentials`
 * Ask `test.key` file and put it to `config/credentials`
 * Run `docker-compose up --build` to run the project. API is available by URL `https://localhost:3000/`
-* Run `docker-compose down - to shut down all ports and protocols.
+* Run `docker-compose down` - to shut down all ports and protocols.
 
 ***
 
