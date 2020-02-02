@@ -29,8 +29,7 @@ Installation is available via `Docker file` and `Local software`
 * Ask `test.key` file and put it to `config/credentials`
 * Install all the libraries - `bundle install`
 * Create the database - `rails db:create`
-* Ask the developers to provide
-* Migrate the database - `rails db:migrate`
-* Create initial data - `rails db:seed`
+* Ask someone from developers team to provide the dump of production database and move it to the root of the project with name `latest.dump`
+* Run `pg_restore --verbose --clean -d my-api_development ./latest.dump` to restore the dump
 * Start server - `rails s`
 
